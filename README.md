@@ -1,0 +1,1 @@
+# Sistema-Inteligente-de-Monitoramento-e-Previs-o-de-Falhas
