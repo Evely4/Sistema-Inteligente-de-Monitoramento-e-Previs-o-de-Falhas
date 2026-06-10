@@ -41,6 +41,5 @@ Certifique-se de ter o Python instalado na sua máquina.
     ```bash
    pip install psutil pandas matplotlib
 
-    Execute o script principal:                                                                                                        Bash
-python main.py
+ Execute o script principal:  Bash python main.py
    
