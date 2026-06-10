@@ -1,6 +1,6 @@
 # Sistema Inteligente de Monitoramento e Previsão de Falhas
 
-Este sistem é um projeto de TCC para o curso de Engenharia de Computação ( UNIVESP) é uma ferramenta de monitoramento de infraestrutura computacional desenvolvida em Python. O sistema realiza a coleta de dados de telemetria em tempo real (CPU, Memória e Disco), processando as informações para identificar comportamentos anômalos e auxiliar na prevenção de falhas em sistemas.
+Este sistema é um projeto de TCC para o curso de Engenharia de Computação ( UNIVESP) é uma ferramenta de monitoramento de infraestrutura computacional desenvolvida em Python. O sistema realiza a coleta de dados de telemetria em tempo real (CPU, Memória e Disco), processando as informações para identificar comportamentos anômalos e auxiliar na prevenção de falhas em sistemas.
 
 ## 📝 Metodologia e Validação
 O desenvolvimento desta solução seguiu a metodologia proposta no Trabalho de Conclusão de Curso, focada na aplicação prática de técnicas de monitoramento e detecção de falhas. A validação do sistema foi realizada utilizando um computador portátil como ambiente base de pesquisa, garantindo a reprodutibilidade da metodologia definida no TCC.
